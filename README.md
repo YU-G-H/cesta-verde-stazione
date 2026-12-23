@@ -26,7 +26,7 @@ I'd keep the second checkout in January and check receipts every week. If receip
 
 ## Limitations
 
-The data covers only weeks 47, 48, and 51; weeks 49 and 50 are missing. A grab-and-go shelf was added in the same week as the second checkout, so I can't say which change brought the new receipts. Some of the coupons may have been used by regular customers, so the leaflet may have brought fewer than 10 new receipts.
+The data covers only weeks 47, 48, and 51; weeks 49 and 50 are missing. A grab-and-go shelf was added in the same week as the second checkout, so I can't say which change brought the new receipts. Some of the coupons may have been used by regular customers, so the leaflet may have brought fewer than 10 new receipts. Week 51 was just before Christmas, so January may be slower.
 
 ## How I checked
 
