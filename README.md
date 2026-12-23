@@ -1,5 +1,3 @@
-# cesta-verde-stazione
-Should a small store keep its second checkout? SQL and spreadsheet project, synthetic data
 # Should a small store keep its second checkout n January?
 
 *Learning project. Cesta Verde is a fictional grocery chain, and all data is synthetic.*
