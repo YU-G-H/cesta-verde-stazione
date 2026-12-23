@@ -1,4 +1,4 @@
-# Should a small store keep its second checkout n January?
+# Should a small store keep its second checkout in January?
 
 *Learning project. Cesta Verde is a fictional grocery chain, and all data is synthetic.*
 
@@ -26,7 +26,7 @@ In my opinion, we should keep the second checkout in January. I'd recommend to o
 
 ## Limitations
 
-The data covers only three week: 47, 48, 51 (the data for weeks 49 and 50 are missing), and the store is fictional. A food shelf started the same week as the second checkout. More, on week 51, some of leaflet were used by customers who already had our card, in this way the number of receipts to count would be different. So I can't say which one brought the new receipts.
+The data covers only three weeks: 47, 48, 51 (the data for weeks 49 and 50 are missing), and the store is fictional. A food shelf started the same week as the second checkout. More, on week 51, some of leaflet were used by customers who already had our card, in this way the number of receipts to count would be different. So I can't say which one brought the new receipts.
 
 ## How I checked
 
